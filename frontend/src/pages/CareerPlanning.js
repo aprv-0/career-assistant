@@ -131,12 +131,12 @@ const CareerPlanning = () => {
       key={role.roleId || index}
     >
       {isRecommendation ? (
-        <div className="bg-slate-900/50 backdrop-blur-sm border border-slate-700/50 rounded-lg p-4">
+        <div className="bg-dark backdrop-blur-sm border border-deepPurple/50 rounded-lg p-4">
           <div className="flex justify-between items-center mb-2">
             <div className="text-lg font-semibold text-white">
               {role.title}
             </div>
-            <div className="text-green-600 font-bold">
+            <div className="text-lightPink font-bold">
               {role.matchScore}% match
             </div>
           </div>
@@ -164,13 +164,13 @@ const CareerPlanning = () => {
         
         {/* Header */}
         <div className="text-center mb-6 sm:mb-8 px-2">
-          <div className="inline-block bg-slate-900/50 backdrop-blur-sm border border-slate-700/50 rounded-full p-4 mb-4 shadow-lg">
+          <div className="inline-block bg-dark backdrop-blur-sm border border-deepPurple/50 rounded-full p-4 mb-4 shadow-lg">
             <span className="text-4xl">🎯</span>
           </div>
-          <h1 className="text-2xl sm:text-4xl font-bold bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent mb-2 sm:mb-4">
+          <h1 className="text-2xl sm:text-4xl font-bold bg-gradient-to-r from-lightPink to-secondary bg-clip-text text-transparent mb-2 sm:mb-4">
             Career Planning
           </h1>
-          <p className="text-sm sm:text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">
+          <p className="text-sm sm:text-lg text-lightPink max-w-2xl mx-auto leading-relaxed">
             Explore career opportunities, get personalized recommendations based on your skills,
             and plan your professional growth journey.
           </p>
@@ -204,13 +204,13 @@ const CareerPlanning = () => {
 
         {/* Tabs */}
         <div className="flex justify-center mb-4 sm:mb-6">
-          <div className="bg-slate-900/50 backdrop-blur-sm rounded-lg p-1 shadow-lg border border-slate-700/50 w-full max-w-md sm:w-auto">
+          <div className="bg-dark backdrop-blur-sm rounded-lg p-1 shadow-lg border border-deepPurple/50 w-full max-w-md sm:w-auto">
             <button
               onClick={() => handleTabChange('explore')}
               className={`w-1/2 sm:w-auto px-4 sm:px-6 py-2 rounded-md font-medium transition-all duration-300 text-sm sm:text-base ${
                 activeTab === 'explore'
-                  ? 'bg-gradient-to-r from-purple-600 to-blue-600 text-white shadow-lg'
-                  : 'text-slate-300 hover:text-white hover:bg-slate-700/50'
+                  ? 'bg-gradient-to-r from-richPurple to-deepPink text-white shadow-lg'
+                  : 'text-lightPink hover:text-white hover:bg-deepPurple/50'
               }`}
             >
               <span className="mr-2">🔍</span>
@@ -220,8 +220,8 @@ const CareerPlanning = () => {
               onClick={() => handleTabChange('recommendations')}
               className={`w-1/2 sm:w-auto px-4 sm:px-6 py-2 rounded-md font-medium transition-all duration-300 text-sm sm:text-base ${
                 activeTab === 'recommendations'
-                  ? 'bg-gradient-to-r from-purple-600 to-blue-600 text-white shadow-lg'
-                  : 'text-slate-300 hover:text-white hover:bg-slate-700/50'
+                  ? 'bg-gradient-to-r from-richPurple to-deepPink text-white shadow-lg'
+                  : 'text-lightPink hover:text-white hover:bg-deepPurple/50'
               }`}
             >
               <span className="mr-2">✨</span>
@@ -242,12 +242,12 @@ const CareerPlanning = () => {
         {skillsGapAnalysis && (
           <div 
             ref={skillsGapRef}
-            className="bg-slate-900/50 backdrop-blur-sm border border-blue-500/30 rounded-lg shadow-xl p-4 sm:p-6 mb-6 mx-2 sm:mx-0 relative"
+            className="bg-dark backdrop-blur-sm border border-primary-500/30 rounded-lg shadow-xl p-4 sm:p-6 mb-6 mx-2 sm:mx-0 relative"
           >
             {/* Back to Card Button */}
             <button
               onClick={handleScrollBackToCard}
-              className="absolute top-4 right-4 bg-slate-800/50 hover:bg-slate-700 text-slate-400 p-2 rounded-full transition-colors duration-200"
+              className="absolute top-4 right-4 bg-dark hover:bg-deepPurple text-lightPink p-2 rounded-full transition-colors duration-200"
               title="Back to role card"
             >
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -261,32 +261,32 @@ const CareerPlanning = () => {
             </h3>
             
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-              <div className="text-center p-4 bg-green-50 rounded-lg">
-                <div className="text-2xl font-bold text-green-600">
+              <div className="text-center p-4 bg-dark/50 rounded-lg">
+                <div className="text-2xl font-bold text-lightPink">
                   {skillsGapAnalysis.overallMatch}%
                 </div>
-                <div className="text-sm text-green-700">Overall Match</div>
+                <div className="text-sm text-lightPink">Overall Match</div>
               </div>
-              <div className="text-center p-4 bg-blue-50 rounded-lg">
-                <div className="text-2xl font-bold text-blue-600">
+              <div className="text-center p-4 bg-dark/50 rounded-lg">
+                <div className="text-2xl font-bold text-lightPink">
                   {skillsGapAnalysis.matchingSkills.length}
                 </div>
-                <div className="text-sm text-blue-700">Skills You Have</div>
+                <div className="text-sm text-lightPink">Skills You Have</div>
               </div>
-              <div className="text-center p-4 bg-orange-50 rounded-lg">
-                <div className="text-2xl font-bold text-orange-600">
+              <div className="text-center p-4 bg-dark/50 rounded-lg">
+                <div className="text-2xl font-bold text-lightPink">
                   {skillsGapAnalysis.missingSkills.length}
                 </div>
-                <div className="text-sm text-orange-700">Skills to Learn</div>
+                <div className="text-sm text-lightPink">Skills to Learn</div>
               </div>
             </div>
 
             {skillsGapAnalysis.matchingSkills.length > 0 && (
               <div className="mt-4">
-                <h4 className="font-medium text-green-800 mb-2">✅ Skills you already have:</h4>
+                <h4 className="font-medium text-lightPink mb-2">✅ Skills you already have:</h4>
                 <div className="flex flex-wrap gap-2">
                   {skillsGapAnalysis.matchingSkills.map((skill, index) => (
-                    <span key={index} className="px-3 py-1 bg-green-100 text-green-800 rounded-full text-sm border border-green-200">
+                    <span key={index} className="px-3 py-1 bg-lightPink/20 text-lightPink rounded-full text-sm border border-lightPink/30">
                       {skill.skill} ({skill.proficiency})
                     </span>
                   ))}
@@ -296,10 +296,10 @@ const CareerPlanning = () => {
 
             {skillsGapAnalysis.missingSkills.length > 0 && (
               <div className="mt-4">
-                <h4 className="font-medium text-orange-800 mb-2">📚 Skills to develop:</h4>
+                <h4 className="font-medium text-lightPink mb-2">📚 Skills to develop:</h4>
                 <div className="flex flex-wrap gap-2">
                   {skillsGapAnalysis.missingSkills.map((skill, index) => (
-                    <span key={index} className="px-3 py-1 bg-orange-100 text-orange-800 rounded-full text-sm border border-orange-200">
+                    <span key={index} className="px-3 py-1 bg-lightPink/20 text-lightPink rounded-full text-sm border border-lightPink/30">
                       {skill.skill} ({skill.proficiency})
                     </span>
                   ))}
@@ -309,10 +309,10 @@ const CareerPlanning = () => {
 
             {skillsGapAnalysis.additionalSkills.length > 0 && (
               <div className="mt-4">
-                <h4 className="font-medium text-blue-800 mb-2">🌟 Additional skills you have:</h4>
+                <h4 className="font-medium text-lightPink mb-2">🌟 Additional skills you have:</h4>
                 <div className="flex flex-wrap gap-2">
                   {skillsGapAnalysis.additionalSkills.map((skill, index) => (
-                    <span key={index} className="px-3 py-1 bg-blue-100 text-blue-800 rounded-full text-sm border border-blue-200">
+                    <span key={index} className="px-3 py-1 bg-lightPink/20 text-lightPink rounded-full text-sm border border-lightPink/30">
                       {skill}
                     </span>
                   ))}
@@ -322,13 +322,13 @@ const CareerPlanning = () => {
 
             {/* Progress Bar */}
             <div className="mt-6">
-              <div className="flex justify-between text-sm text-slate-400 mb-2">
+              <div className="flex justify-between text-sm text-lightPink mb-2">
                 <span>Skill Match Progress</span>
                 <span>{skillsGapAnalysis.overallMatch}%</span>
               </div>
-              <div className="w-full bg-gray-200 rounded-full h-3">
+              <div className="w-full bg-dark/30 rounded-full h-3">
                 <div 
-                  className="bg-gradient-to-r from-green-400 to-green-600 h-3 rounded-full transition-all duration-300"
+                  className="bg-gradient-to-r from-lightPink to-secondary h-3 rounded-full transition-all duration-300"
                   style={{ width: `${skillsGapAnalysis.overallMatch}%` }}
                 ></div>
               </div>
@@ -343,18 +343,18 @@ const CareerPlanning = () => {
               {loading ? (
                 <CareerRolesList loading={true} />
               ) : error ? (
-                <div className="bg-red-50 border border-red-200 rounded-lg p-6 text-center">
-                  <div className="text-red-600 font-medium mb-2">{error}</div>
+                <div className="bg-dark/50 border border-deepPink/30 rounded-lg p-6 text-center">
+                  <div className="text-lightPink font-medium mb-2">{error}</div>
                 </div>
               ) : roles.length === 0 ? (
-                <div className="bg-gray-50 border border-gray-200 rounded-lg p-8 text-center">
-                  <div className="text-slate-500 text-4xl mb-4">🎯</div>
-                  <div className="text-slate-400 mb-2 font-medium">No career roles match your criteria</div>
-                  <div className="text-slate-400 text-sm">Try adjusting your filters to see more opportunities</div>
+                <div className="bg-dark/50 border border-deepPurple/30 rounded-lg p-8 text-center">
+                  <div className="text-lightPink text-4xl mb-4">🎯</div>
+                  <div className="text-lightPink mb-2 font-medium">No career roles match your criteria</div>
+                  <div className="text-lightPink text-sm">Try adjusting your filters to see more opportunities</div>
                 </div>
               ) : (
                 <div>
-                  <div className="mb-4 text-sm text-slate-400">
+                  <div className="mb-4 text-sm text-lightPink">
                     Found <strong>{roles.length}</strong> career role{roles.length !== 1 ? 's' : ''}
                   </div>
                   <div className="space-y-4">
@@ -375,17 +375,17 @@ const CareerPlanning = () => {
               {loading ? (
                 <CareerRolesList loading={true} />
               ) : error ? (
-                <div className="bg-red-50 border border-red-200 rounded-lg p-6 text-center">
-                  <div className="text-red-600 font-medium mb-2">{error}</div>
+                <div className="bg-dark/50 border border-deepPink/30 rounded-lg p-6 text-center">
+                  <div className="text-lightPink font-medium mb-2">{error}</div>
                 </div>
               ) : recommendations.length === 0 ? (
-                <div className="bg-blue-50 border border-blue-200 rounded-lg p-6 text-center">
-                  <div className="text-blue-600 font-medium mb-2">No recommendations yet</div>
-                  <div className="text-blue-500 text-sm">Add skills to your profile to get personalized career recommendations</div>
+                <div className="bg-dark/50 border border-lightPink/30 rounded-lg p-6 text-center">
+                  <div className="text-lightPink font-medium mb-2">No recommendations yet</div>
+                  <div className="text-lightPink text-sm">Add skills to your profile to get personalized career recommendations</div>
                 </div>
               ) : (
                 <div>
-                  <div className="mb-4 text-sm text-slate-400">
+                  <div className="mb-4 text-sm text-lightPink">
                     Based on your skills, here are <strong>{recommendations.length}</strong> recommended career paths
                   </div>
                   <div className="space-y-4">
@@ -406,14 +406,14 @@ const CareerPlanning = () => {
 
         {/* Help Section */}
         {!loading && !error && ((activeTab === 'explore' && roles.length > 0) || (activeTab === 'recommendations' && recommendations.length > 0)) && (
-          <div className="mt-8 bg-blue-50 border border-blue-200 rounded-lg p-4 sm:p-6 mx-2 sm:mx-0">
+          <div className="mt-8 bg-dark/50 border border-lightPink/30 rounded-lg p-4 sm:p-6 mx-2 sm:mx-0">
             <div className="flex items-start">
               <span className="text-2xl mr-3 flex-shrink-0">💡</span>
               <div>
-                <h4 className="font-semibold text-blue-800 mb-2">
+                <h4 className="font-semibold text-lightPink mb-2">
                   Tips for Career Planning
                 </h4>
-                <div className="text-sm text-blue-700 space-y-1">
+                <div className="text-sm text-lightPink space-y-1">
                   <p>• <strong>Skills Gap Analysis:</strong> Click "Analyze Skills Gap" to see what skills you need to develop</p>
                   <p>• <strong>Career Growth:</strong> Look at "Time to advance" to plan your progression timeline</p>
                   <p>• <strong>Personalized Recommendations:</strong> Update your skills in your profile for better matches</p>

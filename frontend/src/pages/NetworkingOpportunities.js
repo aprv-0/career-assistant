@@ -88,13 +88,13 @@ const NetworkingOpportunities = () => {
         
         {/* Header */}
         <div className="text-center mb-6 sm:mb-8 px-2">
-          <div className="inline-block bg-slate-900/50 backdrop-blur-sm border border-slate-700/50 rounded-full p-4 mb-4 shadow-lg">
+          <div className="inline-block bg-dark backdrop-blur-sm border border-deepPurple/50 rounded-full p-4 mb-4 shadow-lg">
             <span className="text-4xl">🤝</span>
           </div>
-          <h1 className="text-2xl sm:text-4xl font-bold bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent mb-2 sm:mb-4">
+          <h1 className="text-2xl sm:text-4xl font-bold bg-gradient-to-r from-lightPink to-secondary bg-clip-text text-transparent mb-2 sm:mb-4">
             Networking Opportunities
           </h1>
-          <p className="text-sm sm:text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">
+          <p className="text-sm sm:text-lg text-lightPink max-w-2xl mx-auto leading-relaxed">
             Discover local and online networking events, tech meetups, career fairs, 
             and professional workshops to grow your network and advance your career.
           </p>
@@ -102,17 +102,17 @@ const NetworkingOpportunities = () => {
 
         {/* Stats Banner */}
         {!loading && !error && (
-          <div className="bg-gradient-to-r from-blue-600/20 to-purple-600/20 backdrop-blur-sm border border-blue-500/30 rounded-lg p-4 sm:p-6 mb-6 mx-2 sm:mx-0">
+          <div className="bg-gradient-to-r from-richPurple/20 to-deepPink/20 backdrop-blur-sm border border-primary-500/30 rounded-lg p-4 sm:p-6 mb-6 mx-2 sm:mx-0">
             <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between">
               <div className="mb-2 sm:mb-0">
                 <div className="text-2xl sm:text-3xl font-bold text-white">
                   {getEventCountText()}
                 </div>
-                <div className="text-blue-200">
+                <div className="text-lightPink">
                   {activeTab === 'all' ? 'networking events available' : 'upcoming this month'}
                 </div>
               </div>
-              <div className="flex items-center space-x-4 text-blue-200 text-sm">
+              <div className="flex items-center space-x-4 text-lightPink text-sm">
                 <span className="flex items-center">
                   <span className="mr-1">🏙️</span>
                   Local & Online
@@ -128,13 +128,13 @@ const NetworkingOpportunities = () => {
 
         {/* Tabs */}
         <div className="flex justify-center mb-4 sm:mb-6">
-          <div className="bg-slate-900/50 backdrop-blur-sm rounded-lg p-1 shadow-lg border border-slate-700/50 w-full max-w-md sm:w-auto">
+          <div className="bg-dark backdrop-blur-sm rounded-lg p-1 shadow-lg border border-deepPurple/50 w-full max-w-md sm:w-auto">
             <button
               onClick={() => handleTabChange('all')}
               className={`w-1/2 sm:w-auto px-4 sm:px-6 py-2 rounded-md font-medium transition-all duration-300 text-sm sm:text-base ${
                 activeTab === 'all'
-                  ? 'bg-gradient-to-r from-blue-600 to-purple-600 text-white shadow-lg'
-                  : 'text-slate-300 hover:text-white hover:bg-slate-700/50'
+                  ? 'bg-gradient-to-r from-richPurple to-deepPink text-white shadow-lg'
+                  : 'text-lightPink hover:text-white hover:bg-deepPurple/50'
               }`}
             >
               <span className="mr-2">📋</span>
@@ -144,8 +144,8 @@ const NetworkingOpportunities = () => {
               onClick={() => handleTabChange('upcoming')}
               className={`w-1/2 sm:w-auto px-4 sm:px-6 py-2 rounded-md font-medium transition-all duration-300 text-sm sm:text-base ${
                 activeTab === 'upcoming'
-                  ? 'bg-gradient-to-r from-blue-600 to-purple-600 text-white shadow-lg'
-                  : 'text-slate-300 hover:text-white hover:bg-slate-700/50'
+                  ? 'bg-gradient-to-r from-richPurple to-deepPink text-white shadow-lg'
+                  : 'text-lightPink hover:text-white hover:bg-deepPurple/50'
               }`}
             >
               <span className="mr-2">⭐</span>
@@ -175,14 +175,14 @@ const NetworkingOpportunities = () => {
 
         {/* Help Section */}
         {!loading && !error && (events.length > 0 || upcomingEvents.length > 0) && (
-          <div className="mt-8 bg-yellow-900/20 border border-yellow-500/30 rounded-lg p-4 sm:p-6 mx-2 sm:mx-0">
+          <div className="mt-8 bg-dark/20 border border-lightPink/30 rounded-lg p-4 sm:p-6 mx-2 sm:mx-0">
             <div className="flex items-start">
               <span className="text-2xl mr-3 flex-shrink-0">💡</span>
               <div>
-                <h4 className="font-semibold text-yellow-400 mb-2">
+                <h4 className="font-semibold text-lightPink mb-2">
                   Make the Most of Networking Events
                 </h4>
-                <div className="text-sm text-yellow-300 space-y-1">
+                <div className="text-sm text-lightPink space-y-1">
                   <p>• <strong>Prepare:</strong> Research attendees and organizers beforehand</p>
                   <p>• <strong>Engage:</strong> Ask questions, share experiences, and exchange contacts</p>
                   <p>• <strong>Follow up:</strong> Connect on LinkedIn within 24 hours after the event</p>

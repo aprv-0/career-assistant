@@ -15,23 +15,23 @@ const JobCard = ({ job }) => {
 
   const getCategoryColor = (category) => {
     const colors = {
-      'remote': 'bg-green-100 text-green-800',
-      'startup': 'bg-purple-100 text-purple-800',
-      'general': 'bg-blue-100 text-blue-800',
-      'tech': 'bg-indigo-100 text-indigo-800'
+      'remote': 'bg-primary-500/20 text-primary-300',
+      'startup': 'bg-secondary/20 text-secondary',
+      'general': 'bg-lightPink/20 text-lightPink',
+      'tech': 'bg-accent/20 text-accent'
     };
-    return colors[category] || 'bg-gray-100 text-slate-200';
+    return colors[category] || 'bg-dark/20 text-lightPink';
   };
 
   return (
-    <div className="bg-slate-900/50 backdrop-blur-sm border border-slate-700/50 rounded-lg p-4 sm:p-6 mb-4 hover:shadow-xl transition-all duration-200 hover:border-blue-400/50">
+    <div className="bg-dark/50 backdrop-blur-sm border border-deepPurple/50 rounded-lg p-4 sm:p-6 mb-4 hover:shadow-xl transition-all duration-200 hover:border-primary-300/50">
       {/* Header - Mobile Responsive */}
       <div className="flex flex-col sm:flex-row sm:justify-between sm:items-start mb-3 space-y-2 sm:space-y-0">
         <div className="flex-1 min-w-0"> {/* min-w-0 prevents text overflow */}
           <h3 className="text-base sm:text-lg font-semibold text-white mb-2 leading-tight break-words">
             {job.title}
           </h3>
-          <div className="flex flex-col sm:flex-row sm:items-center text-slate-400 mb-2 space-y-1 sm:space-y-0">
+          <div className="flex flex-col sm:flex-row sm:items-center text-lightPink mb-2 space-y-1 sm:space-y-0">
             <span className="font-medium text-sm sm:text-base">{job.company}</span>
             <span className="hidden sm:inline mx-2">•</span>
             <span className="text-sm sm:text-base">{job.location}</span>
@@ -45,7 +45,7 @@ const JobCard = ({ job }) => {
       </div>
 
       {/* Description */}
-      <p className="text-slate-300 text-sm mb-4 line-clamp-3">
+      <p className="text-lightPink text-sm mb-4 line-clamp-3">
         {job.description.length > 120 
           ? `${job.description.substring(0, 120)}...` 
           : job.description
@@ -54,7 +54,7 @@ const JobCard = ({ job }) => {
 
       {/* Footer - Mobile Responsive */}
       <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center space-y-3 sm:space-y-0">
-        <div className="flex items-center space-x-2 text-xs text-slate-400">
+        <div className="flex items-center space-x-2 text-xs text-lightPink">
           <span>{formatDate(job.pubDate)}</span>
           <span>•</span>
           <span className="truncate">{job.source}</span>
@@ -64,7 +64,7 @@ const JobCard = ({ job }) => {
           href={job.link}
           target="_blank"
           rel="noopener noreferrer"
-          className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-md text-sm font-medium transition-colors duration-200 text-center w-full sm:w-auto"
+          className="bg-gradient-to-r from-richPurple to-deepPink hover:from-richPurple/90 hover:to-deepPink/90 text-white px-4 py-2 rounded-md text-sm font-medium transition-all duration-200 text-center w-full sm:w-auto"
         >
           View Job
         </a>

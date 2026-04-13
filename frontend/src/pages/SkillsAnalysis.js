@@ -132,22 +132,22 @@ const SkillsAnalysis = () => {
 
   return (
     <div className="min-h-screen py-12">
-      <div className="max-w-6xl mx-auto bg-slate-900/50 backdrop-blur-sm border border-slate-700/50 rounded-xl p-8 shadow-2xl">
+      <div className="max-w-6xl mx-auto bg-dark backdrop-blur-sm border border-deepPurple/50 rounded-xl p-8 shadow-2xl">
         <div className="text-center mb-8">
-          <h1 className="text-3xl font-bold mb-4 bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">Comprehensive Skills Analysis</h1>
-          <p className="text-slate-300">Explore traditional and modern career paths, analyze your skills gap, and get personalized recommendations.</p>
+          <h1 className="text-3xl font-bold mb-4 bg-gradient-to-r from-lightPink to-secondary bg-clip-text text-transparent">Comprehensive Skills Analysis</h1>
+          <p className="text-lightPink">Explore traditional and modern career paths, analyze your skills gap, and get personalized recommendations.</p>
         </div>
 
         {/* Tab Navigation */}
         <div className="mb-8">
-          <div className="border-b border-slate-700/50">
+          <div className="border-b border-deepPurple/50">
             <nav className="-mb-px flex space-x-8">
               <button
                 onClick={() => setActiveTab('traditional')}
                 className={`py-2 px-1 border-b-2 font-medium text-sm whitespace-nowrap transition-colors ${
                   activeTab === 'traditional'
-                    ? 'border-blue-400 text-blue-400'
-                    : 'border-transparent text-slate-400 hover:text-slate-300 hover:border-slate-500'
+                    ? 'border-blue-400 text-lightPink'
+                    : 'border-deepPurple/50 text-lightPink hover:text-lightPink hover:border-slate-500'
                 }`}
               >
                 🏛️ Traditional Careers
@@ -156,8 +156,8 @@ const SkillsAnalysis = () => {
                 onClick={() => setActiveTab('modern')}
                 className={`py-2 px-1 border-b-2 font-medium text-sm whitespace-nowrap transition-colors ${
                   activeTab === 'modern'
-                    ? 'border-blue-400 text-blue-400'
-                    : 'border-transparent text-slate-400 hover:text-slate-300 hover:border-slate-500'
+                    ? 'border-blue-400 text-lightPink'
+                    : 'border-deepPurple/50 text-lightPink hover:text-lightPink hover:border-slate-500'
                 }`}
               >
                 🚀 Modern Careers
@@ -172,11 +172,11 @@ const SkillsAnalysis = () => {
               {/* Traditional Career Path Selection */}
               <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                 <div>
-                  <label className="block text-slate-300 mb-2 font-medium">Career Field</label>
+                  <label className="block text-lightPink mb-2 font-medium">Career Field</label>
                   <select
                     value={selectedField}
                     onChange={(e) => handleFieldChange(e.target.value)}
-                    className="w-full bg-slate-800/50 border border-slate-600/50 rounded-lg px-3 py-2 text-white focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                    className="w-full bg-dark border border-deepPurple/50 rounded-lg px-3 py-2 text-white focus:ring-2 focus:ring-lightPink focus:border-deepPurple/50"
                   >
                     <option value="">Select Field...</option>
                     {Object.keys(careerFields).map(field => (
@@ -186,12 +186,12 @@ const SkillsAnalysis = () => {
                 </div>
 
                 <div>
-                  <label className="block text-slate-300 mb-2 font-medium">Sub-Field</label>
+                  <label className="block text-lightPink mb-2 font-medium">Sub-Field</label>
                   <select
                     value={selectedSubField}
                     onChange={(e) => handleSubFieldChange(e.target.value)}
                     disabled={!selectedField}
-                    className="w-full bg-slate-800/50 border border-slate-600/50 rounded-lg px-3 py-2 text-white focus:ring-2 focus:ring-blue-500 focus:border-transparent disabled:bg-slate-700/50 disabled:text-slate-400"
+                    className="w-full bg-dark border border-deepPurple/50 rounded-lg px-3 py-2 text-white focus:ring-2 focus:ring-lightPink focus:border-deepPurple/50 disabled:bg-dark/50 disabled:text-lightPink"
                   >
                     <option value="">Select Sub-Field...</option>
                     {selectedField && Object.keys(careerFields[selectedField]?.subFields || {}).map(subField => (
@@ -201,12 +201,12 @@ const SkillsAnalysis = () => {
                 </div>
 
                 <div>
-                  <label className="block text-slate-300 mb-2 font-medium">Job Role</label>
+                  <label className="block text-lightPink mb-2 font-medium">Job Role</label>
                   <select
                     value={selectedRole}
                     onChange={(e) => handleRoleChange(e.target.value)}
                     disabled={!selectedSubField}
-                    className="w-full bg-slate-800/50 border border-slate-600/50 rounded-lg px-3 py-2 text-white focus:ring-2 focus:ring-blue-500 focus:border-transparent disabled:bg-slate-700/50 disabled:text-slate-400"
+                    className="w-full bg-dark border border-deepPurple/50 rounded-lg px-3 py-2 text-white focus:ring-2 focus:ring-lightPink focus:border-deepPurple/50 disabled:bg-dark/50 disabled:text-lightPink"
                   >
                     <option value="">Select Role...</option>
                     {getAvailableRoles().map(role => (
@@ -220,11 +220,11 @@ const SkillsAnalysis = () => {
             <>
               {/* Modern Career Selection */}
               <div>
-                <label className="block text-slate-300 mb-2 font-medium">Modern Job Role</label>
+                <label className="block text-lightPink mb-2 font-medium">Modern Job Role</label>
                 <select
                   value={selectedRole}
                   onChange={(e) => handleRoleChange(e.target.value)}
-                  className="w-full bg-slate-800/50 border border-slate-600/50 rounded-lg px-3 py-2 text-white focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                  className="w-full bg-dark border border-deepPurple/50 rounded-lg px-3 py-2 text-white focus:ring-2 focus:ring-lightPink focus:border-deepPurple/50"
                 >
                   <option value="">Select Modern Role...</option>
                   {getModernRoles().map(role => (
@@ -241,8 +241,8 @@ const SkillsAnalysis = () => {
               <h3 className="text-lg font-semibold text-white">Select Your Current Skills:</h3>
               
               {Object.entries(skillCategories).map(([category, skills]) => (
-                <div key={category} className="border border-slate-600/50 rounded-lg p-4 bg-slate-800/30">
-                  <h4 className="font-medium text-slate-300 mb-3">{category}:</h4>
+                <div key={category} className="border border-deepPurple/50 rounded-lg p-4 bg-slate-800/30">
+                  <h4 className="font-medium text-lightPink mb-3">{category}:</h4>
                   <div className="flex flex-wrap gap-2">
                     {skills.map(skill => (
                       <button
@@ -251,8 +251,8 @@ const SkillsAnalysis = () => {
                         onClick={() => handleSkillToggle(skill)}
                         className={`px-3 py-1 rounded-full text-sm font-medium transition-all duration-300 ${
                           userSkills.includes(skill)
-                            ? 'bg-blue-500 text-white shadow-lg'
-                            : 'bg-slate-700 text-slate-300 hover:bg-slate-600 hover:text-white'
+                            ? 'bg-gradient-to-r from-richPurple to-deepPink text-white shadow-lg'
+                            : 'bg-dark text-lightPink hover:bg-deepPurple hover:text-lightPink'
                         }`}
                       >
                         {skill}
@@ -267,7 +267,7 @@ const SkillsAnalysis = () => {
           <button
             type="submit"
             disabled={loading || !selectedRole || userSkills.length === 0}
-            className="w-full bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-500 hover:to-purple-500 disabled:from-slate-600 disabled:to-slate-700 text-white font-medium py-3 px-6 rounded-lg transition-all duration-300 flex items-center justify-center shadow-lg hover:shadow-xl disabled:shadow-none"
+            className="w-full bg-gradient-to-r from-richPurple to-deepPink hover:from-richPurple/90 hover:to-deepPink/90 disabled:from-dark disabled:to-dark text-white font-medium py-3 px-6 rounded-lg transition-all duration-300 flex items-center justify-center shadow-lg hover:shadow-xl disabled:shadow-none"
           >
             {loading ? (
               <>
@@ -282,45 +282,45 @@ const SkillsAnalysis = () => {
 
         {analysis && (
           <div className="mt-8 space-y-6">
-            <div className="bg-gradient-to-r from-blue-900/20 to-purple-900/20 rounded-xl p-6 border border-blue-500/30">
-              <h3 className="text-xl font-bold mb-4 text-blue-400 flex items-center">
+            <div className="bg-gradient-to-r from-richPurple/20 to-deepPink/20 rounded-xl p-6 border border-primary-500/30">
+              <h3 className="text-xl font-bold mb-4 text-lightPink flex items-center">
                 📊 Analysis Results for: {analysis.role}
               </h3>
               
               {analysis.field && (
-                <div className="mb-4 text-sm text-slate-300">
+                <div className="mb-4 text-sm text-lightPink">
                   <span className="font-medium">Field:</span> {analysis.field} → {analysis.subField}
                 </div>
               )}
               
               <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
-                <div className="bg-slate-800/50 rounded-lg p-4 text-center shadow-lg border border-slate-700/50">
-                  <div className="text-2xl font-bold text-blue-400">{analysis.userSkillsCount}</div>
-                  <div className="text-sm text-slate-300">Skills Selected</div>
+                <div className="bg-dark rounded-lg p-4 text-center shadow-lg border border-deepPurple/50">
+                  <div className="text-2xl font-bold text-lightPink">{analysis.userSkillsCount}</div>
+                  <div className="text-sm text-lightPink">Skills Selected</div>
                 </div>
-                <div className="bg-slate-800/50 rounded-lg p-4 text-center shadow-lg border border-slate-700/50">
-                  <div className={`text-2xl font-bold ${analysis.readinessScore >= 70 ? 'text-green-400' : analysis.readinessScore >= 40 ? 'text-yellow-400' : 'text-red-400'}`}>
+                <div className="bg-dark rounded-lg p-4 text-center shadow-lg border border-deepPurple/50">
+                  <div className={`text-2xl font-bold ${analysis.readinessScore >= 70 ? 'text-lightPink' : analysis.readinessScore >= 40 ? 'text-yellow-400' : 'text-lightPink'}`}>
                     {analysis.readinessScore}%
                   </div>
-                  <div className="text-sm text-slate-300">Job Readiness</div>
+                  <div className="text-sm text-lightPink">Job Readiness</div>
                 </div>
-                <div className="bg-slate-800/50 rounded-lg p-4 text-center shadow-lg border border-slate-700/50">
+                <div className="bg-dark rounded-lg p-4 text-center shadow-lg border border-deepPurple/50">
                   <div className="text-2xl font-bold text-purple-400">{analysis.missingRequired.length}</div>
-                  <div className="text-sm text-slate-300">Skills to Learn</div>
+                  <div className="text-sm text-lightPink">Skills to Learn</div>
                 </div>
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
                 {/* Skills You Have */}
-                <div className="bg-green-900/20 rounded-lg p-4 border border-green-500/30">
-                  <h4 className="font-semibold text-green-400 mb-3">✅ Skills You Have:</h4>
+                <div className="bg-dark/20 rounded-lg p-4 border border-lightPink/30">
+                  <h4 className="font-semibold text-lightPink mb-3">✅ Skills You Have:</h4>
                   
                   {analysis.hasRequired.length > 0 && (
                     <div className="mb-3">
-                      <h5 className="font-medium text-green-300 mb-2">Required Skills:</h5>
+                      <h5 className="font-medium text-lightPink mb-2">Required Skills:</h5>
                       <div className="flex flex-wrap gap-2">
                         {analysis.hasRequired.map((skill, i) => (
-                          <span key={i} className="bg-green-600/20 text-green-300 px-3 py-1 rounded-full text-sm border border-green-500/30">
+                          <span key={i} className="bg-lightPink/20 text-lightPink px-3 py-1 rounded-full text-sm border border-lightPink/30">
                             {skill}
                           </span>
                         ))}
@@ -330,10 +330,10 @@ const SkillsAnalysis = () => {
 
                   {analysis.hasNiceToHave.length > 0 && (
                     <div>
-                      <h5 className="font-medium text-green-300 mb-2">Nice-to-Have Skills:</h5>
+                      <h5 className="font-medium text-lightPink mb-2">Nice-to-Have Skills:</h5>
                       <div className="flex flex-wrap gap-2">
                         {analysis.hasNiceToHave.map((skill, i) => (
-                          <span key={i} className="bg-green-600/20 text-green-300 px-3 py-1 rounded-full text-sm border border-green-500/30">
+                          <span key={i} className="bg-lightPink/20 text-lightPink px-3 py-1 rounded-full text-sm border border-lightPink/30">
                             {skill}
                           </span>
                         ))}
@@ -343,15 +343,15 @@ const SkillsAnalysis = () => {
                 </div>
 
                 {/* Skills to Learn */}
-                <div className="bg-red-900/20 rounded-lg p-4 border border-red-500/30">
-                  <h4 className="font-semibold text-red-400 mb-3">📚 Skills to Learn:</h4>
+                <div className="bg-deepPurple/20 rounded-lg p-4 border border-deepPink/30">
+                  <h4 className="font-semibold text-lightPink mb-3">📚 Skills to Learn:</h4>
                   
                   {analysis.missingRequired.length > 0 && (
                     <div className="mb-3">
-                      <h5 className="font-medium text-red-300 mb-2">Missing Required Skills:</h5>
+                      <h5 className="font-medium text-lightPink mb-2">Missing Required Skills:</h5>
                       <div className="flex flex-wrap gap-2">
                         {analysis.missingRequired.map((skill, i) => (
-                          <span key={i} className="bg-red-600/20 text-red-300 px-3 py-1 rounded-full text-sm border border-red-500/30">
+                          <span key={i} className="bg-lightPink/20 text-lightPink px-3 py-1 rounded-full text-sm border border-deepPink/30">
                             {skill}
                           </span>
                         ))}
@@ -361,10 +361,10 @@ const SkillsAnalysis = () => {
 
                   {analysis.missingNiceToHave.length > 0 && (
                     <div>
-                      <h5 className="font-medium text-red-300 mb-2">Additional Skills to Consider:</h5>
+                      <h5 className="font-medium text-lightPink mb-2">Additional Skills to Consider:</h5>
                       <div className="flex flex-wrap gap-2">
                         {analysis.missingNiceToHave.map((skill, i) => (
-                          <span key={i} className="bg-orange-600/20 text-orange-300 px-3 py-1 rounded-full text-sm border border-orange-500/30">
+                          <span key={i} className="bg-lightPink/20 text-lightPink px-3 py-1 rounded-full text-sm border border-lightPink/30">
                             {skill}
                           </span>
                         ))}
@@ -374,13 +374,13 @@ const SkillsAnalysis = () => {
                 </div>
               </div>
 
-              <div className="bg-blue-900/20 rounded-lg p-4 border border-blue-500/30">
-                <h4 className="font-semibold text-blue-400 mb-3">💡 Recommendations:</h4>
+              <div className="bg-dark/20 rounded-lg p-4 border border-primary-500/30">
+                <h4 className="font-semibold text-lightPink mb-3">💡 Recommendations:</h4>
                 <ul className="space-y-2">
                   {analysis.recommendations.map((rec, i) => (
                     <li key={i} className="flex items-start">
-                      <span className="text-blue-400 mr-2 mt-1">✓</span>
-                      <span className="text-slate-300">{rec}</span>
+                      <span className="text-lightPink mr-2 mt-1">✓</span>
+                      <span className="text-lightPink">{rec}</span>
                     </li>
                   ))}
                 </ul>

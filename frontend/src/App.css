@@ -1,5 +1,6 @@
 .App {
   text-align: center;
+  background-color: #1A1A1D; /* Using your darkest color as background */
 }
 
 .App-logo {
@@ -14,18 +15,18 @@
 }
 
 .App-header {
-  background-color: #282c34;
+  background-color: #1A1A1D; /* Using your darkest color */
   min-height: 100vh;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   font-size: calc(10px + 2vmin);
-  color: white;
+  color: #DDC3C3; /* Using your lightest color for text */
 }
 
 .App-link {
-  color: #61dafb;
+  color: #A376A2; /* Using your secondary color */
 }
 
 @keyframes App-logo-spin {
@@ -35,4 +36,69 @@
   to {
     transform: rotate(360deg);
   }
+}
+
+/* Adding custom color classes for the theme */
+.bg-primary-dark {
+  background-color: #1A1A1D;
+}
+
+.bg-deep-purple {
+  background-color: #3B1C32;
+}
+
+.bg-rich-purple {
+  background-color: #6A1E55;
+}
+
+.bg-deep-pink {
+  background-color: #A64D79;
+}
+
+.bg-light-pink {
+  background-color: #DDC3C3;
+}
+
+.bg-lavender {
+  background-color: #A376A2;
+}
+
+.bg-purple {
+  background-color: #8D5F8C;
+}
+
+.bg-dark-purple {
+  background-color: #6B3F69;
+}
+
+.text-primary-dark {
+  color: #1A1A1D;
+}
+
+.text-deep-purple {
+  color: #3B1C32;
+}
+
+.text-rich-purple {
+  color: #6A1E55;
+}
+
+.text-deep-pink {
+  color: #A64D79;
+}
+
+.text-light-pink {
+  color: #DDC3C3;
+}
+
+.text-lavender {
+  color: #A376A2;
+}
+
+.text-purple {
+  color: #8D5F8C;
+}
+
+.text-dark-purple {
+  color: #6B3F69;
 }

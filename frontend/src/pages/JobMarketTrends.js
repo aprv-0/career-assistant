@@ -80,10 +80,10 @@ const JobMarketTrends = () => {
       <div className="max-w-6xl mx-auto">
         {/* Header - Mobile Optimized */}
         <div className="text-center mb-6 sm:mb-8 px-2">
-          <h1 className="text-2xl sm:text-4xl font-bold bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent mb-2 sm:mb-4">
+          <h1 className="text-2xl sm:text-4xl font-bold bg-gradient-to-r from-lightPink to-secondary bg-clip-text text-transparent mb-2 sm:mb-4">
             Job Market Trends
           </h1>
-          <p className="text-sm sm:text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">
+          <p className="text-sm sm:text-lg text-lightPink max-w-2xl mx-auto leading-relaxed">
             Discover the latest job opportunities from top job boards and stay updated 
             with current market trends in the tech industry.
           </p>
@@ -91,13 +91,13 @@ const JobMarketTrends = () => {
 
         {/* Tabs - Mobile Responsive */}
         <div className="flex justify-center mb-4 sm:mb-6">
-          <div className="bg-slate-900/50 backdrop-blur-sm rounded-lg p-1 shadow-lg border border-slate-700/50 w-full max-w-sm sm:w-auto">
+          <div className="bg-dark backdrop-blur-sm rounded-lg p-1 shadow-lg border border-deepPurple/50 w-full max-w-sm sm:w-auto">
             <button
               onClick={() => handleTabChange('all')}
               className={`w-1/2 sm:w-auto px-4 sm:px-6 py-2 rounded-md font-medium transition-all duration-300 text-sm sm:text-base ${
                 activeTab === 'all'
-                  ? 'bg-gradient-to-r from-blue-600 to-purple-600 text-white shadow-lg'
-                  : 'text-slate-300 hover:text-white hover:bg-slate-700/50'
+                  ? 'bg-gradient-to-r from-richPurple to-deepPink text-white shadow-lg'
+                  : 'text-lightPink hover:text-white hover:bg-deepPurple/50'
               }`}
             >
               All Jobs
@@ -106,8 +106,8 @@ const JobMarketTrends = () => {
               onClick={() => handleTabChange('trending')}
               className={`w-1/2 sm:w-auto px-4 sm:px-6 py-2 rounded-md font-medium transition-all duration-300 text-sm sm:text-base ${
                 activeTab === 'trending'
-                  ? 'bg-gradient-to-r from-blue-600 to-purple-600 text-white shadow-lg'
-                  : 'text-slate-300 hover:text-white hover:bg-slate-700/50'
+                  ? 'bg-gradient-to-r from-richPurple to-deepPink text-white shadow-lg'
+                  : 'text-lightPink hover:text-white hover:bg-deepPurple/50'
               }`}
             >
               Trending
@@ -125,15 +125,15 @@ const JobMarketTrends = () => {
 
         {/* Stats - Mobile Responsive */}
         {!loading && !error && (
-          <div className="bg-slate-900/50 backdrop-blur-sm rounded-lg shadow-lg border border-slate-700/50 p-3 sm:p-4 mb-4 sm:mb-6 mx-2 sm:mx-0">
+          <div className="bg-dark backdrop-blur-sm rounded-lg shadow-lg border border-deepPurple/50 p-3 sm:p-4 mb-4 sm:mb-6 mx-2 sm:mx-0">
             <div className="text-center">
-              <span className="text-xl sm:text-2xl font-bold text-blue-400">
+              <span className="text-xl sm:text-2xl font-bold text-lightPink">
                 {activeTab === 'all' 
                   ? (pagination?.totalJobs || jobs.length)
                   : trendingJobs.length
                 }
               </span>
-              <span className="text-slate-300 ml-2 text-sm sm:text-base">
+              <span className="text-lightPink ml-2 text-sm sm:text-base">
                 {activeTab === 'all' ? 'jobs available' : 'trending jobs'}
               </span>
             </div>

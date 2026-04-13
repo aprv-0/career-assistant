@@ -125,8 +125,8 @@ const SkillEnhancement = () => {
     return (
       <div className="min-h-screen flex items-center justify-center">
         <div className="text-center">
-          <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-blue-400 mx-auto"></div>
-          <p className="mt-4 text-slate-300">Loading skills...</p>
+          <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-lightPink mx-auto"></div>
+          <p className="mt-4 text-lightPink">Loading skills...</p>
         </div>
       </div>
     );
@@ -135,11 +135,11 @@ const SkillEnhancement = () => {
   return (
     <div className="min-h-screen">
       {/* Header */}
-      <div className="bg-slate-900/50 backdrop-blur-sm border-b border-slate-700/50 shadow-lg">
+      <div className="bg-dark backdrop-blur-sm border-b border-deepPurple/50 shadow-lg">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
           <div className="text-center">
-            <h1 className="text-3xl font-bold bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">Skill Enhancement</h1>
-            <p className="mt-2 text-lg text-slate-300">
+            <h1 className="text-3xl font-bold bg-gradient-to-r from-lightPink to-secondary bg-clip-text text-transparent">Skill Enhancement</h1>
+            <p className="mt-2 text-lg text-lightPink">
               Discover, learn, and master new skills to advance your career
             </p>
           </div>
@@ -149,11 +149,11 @@ const SkillEnhancement = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         {/* Error Display */}
         {error && (
-          <div className="bg-red-900/20 border border-red-500/30 rounded-lg p-4 mb-6">
-            <p className="text-red-300">{error}</p>
+          <div className="bg-deepPurple/20 border border-deepPink/30 rounded-lg p-4 mb-6">
+            <p className="text-lightPink">{error}</p>
             <button
               onClick={() => setError('')}
-              className="text-red-400 hover:text-red-300 text-sm ml-2 transition-colors"
+              className="text-lightPink hover:text-lightPink text-sm ml-2 transition-colors"
             >
               Dismiss
             </button>
@@ -161,23 +161,23 @@ const SkillEnhancement = () => {
         )}
 
         {/* Filters */}
-        <div className="bg-slate-900/50 backdrop-blur-sm border border-slate-700/50 rounded-lg shadow-lg p-6 mb-8">
+        <div className="bg-dark backdrop-blur-sm border border-deepPurple/50 rounded-lg shadow-lg p-6 mb-8">
           <h2 className="text-xl font-semibold text-white mb-4">Find Skills</h2>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
             <div>
-              <label className="block text-sm font-medium text-slate-300 mb-2">Search</label>
+              <label className="block text-sm font-medium text-lightPink mb-2">Search</label>
               <input
                 type="text"
                 placeholder="Search skills..."
-                className="w-full bg-slate-800/50 border border-slate-600/50 rounded-lg px-3 py-2 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                className="w-full bg-dark border border-deepPurple/50 rounded-lg px-3 py-2 text-white placeholder-lightPink focus:outline-none focus:ring-2 focus:ring-lightPink focus:border-deepPurple/50"
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
               />
             </div>
             <div>
-              <label className="block text-sm font-medium text-slate-300 mb-2">Category</label>
+              <label className="block text-sm font-medium text-lightPink mb-2">Category</label>
               <select
-                className="w-full bg-slate-800/50 border border-slate-600/50 rounded-lg px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                className="w-full bg-dark border border-deepPurple/50 rounded-lg px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-lightPink focus:border-deepPurple/50"
                 value={selectedCategory}
                 onChange={(e) => setSelectedCategory(e.target.value)}
               >
@@ -190,9 +190,9 @@ const SkillEnhancement = () => {
               </select>
             </div>
             <div>
-              <label className="block text-sm font-medium text-slate-300 mb-2">Difficulty</label>
+              <label className="block text-sm font-medium text-lightPink mb-2">Difficulty</label>
               <select
-                className="w-full bg-slate-800/50 border border-slate-600/50 rounded-lg px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                className="w-full bg-dark border border-deepPurple/50 rounded-lg px-3 py-2 text-white focus:outline-none focus:ring-2 focus:ring-lightPink focus:border-deepPurple/50"
                 value={selectedDifficulty}
                 onChange={(e) => setSelectedDifficulty(e.target.value)}
               >
@@ -209,7 +209,7 @@ const SkillEnhancement = () => {
                   setSelectedDifficulty('');
                   setSearchTerm('');
                 }}
-                className="w-full bg-slate-700 hover:bg-slate-600 text-slate-300 py-2 px-4 rounded-lg transition-all duration-300"
+                className="w-full bg-gradient-to-r from-deepPurple to-richPurple hover:from-deepPurple/90 hover:to-richPurple/90 text-lightPink py-2 px-4 rounded-lg transition-all duration-300"
               >
                 Clear Filters
               </button>
@@ -231,9 +231,9 @@ const SkillEnhancement = () => {
             ))
           ) : (
             <div className="col-span-full text-center py-12">
-              <div className="text-slate-500 text-4xl mb-4">🔍</div>
+              <div className="text-lightPink text-4xl mb-4">🔍</div>
               <h3 className="text-lg font-medium text-white mb-2">No skills found</h3>
-              <p className="text-slate-400">Try adjusting your search filters</p>
+              <p className="text-lightPink">Try adjusting your search filters</p>
             </div>
           )}
         </div>
@@ -241,7 +241,7 @@ const SkillEnhancement = () => {
         {/* Resources Modal */}
         {showResources && (
           <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-40 p-4">
-            <div className="bg-slate-900/50 backdrop-blur-sm border border-slate-700/50 rounded-lg max-w-4xl w-full max-h-96 overflow-y-auto">
+            <div className="bg-dark backdrop-blur-sm border border-deepPurple/50 rounded-lg max-w-4xl w-full max-h-96 overflow-y-auto">
               <div className="p-6">
                 <div className="flex justify-between items-center mb-4">
                   <h3 className="text-xl font-semibold text-white">
@@ -249,7 +249,7 @@ const SkillEnhancement = () => {
                   </h3>
                   <button
                     onClick={() => setShowResources(false)}
-                    className="text-slate-500 hover:text-slate-400 text-2xl"
+                    className="text-lightPink hover:text-lightPink text-2xl"
                   >
                     ×
                   </button>
@@ -258,28 +258,28 @@ const SkillEnhancement = () => {
                 {loadingResources ? (
                   <div className="text-center py-8">
                     <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-blue-600 mx-auto"></div>
-                    <p className="mt-2 text-slate-400">Loading resources...</p>
+                    <p className="mt-2 text-lightPink">Loading resources...</p>
                   </div>
                 ) : skillResources.length > 0 ? (
                   <div className="space-y-4">
                     {skillResources.map((resource, index) => (
-                      <div key={index} className="border border-gray-200 rounded-lg p-4">
+                      <div key={index} className="border border-deepPurple/50 rounded-lg p-4">
                         <div className="flex justify-between items-start mb-2">
                           <h4 className="font-semibold text-white">{resource.title}</h4>
                           <div className="flex gap-2">
-                            <span className={`text-xs px-2 py-1 rounded ${resource.price?.isFree ? 'bg-green-100 text-green-800' : 'bg-blue-100 text-blue-800'}`}>
+                            <span className={`text-xs px-2 py-1 rounded ${resource.price?.isFree ? 'bg-lightPink/20 text-lightPink' : 'bg-lightPink/20 text-lightPink'}`}>
                               {resource.price?.isFree ? 'Free' : `₹${resource.price?.amount}`}
                             </span>
-                            <span className="text-xs bg-purple-100 text-purple-800 px-2 py-1 rounded">
+                            <span className="text-xs bg-lightPink/20 text-lightPink px-2 py-1 rounded">
                               {resource.provider}
                             </span>
                           </div>
                         </div>
                         
-                        <p className="text-slate-400 text-sm mb-3">{resource.description}</p>
+                        <p className="text-lightPink text-sm mb-3">{resource.description}</p>
                         
                         <div className="flex justify-between items-center">
-                          <div className="flex gap-4 text-sm text-slate-400">
+                          <div className="flex gap-4 text-sm text-lightPink">
                             <span>⭐ {resource.rating?.toFixed(1)}</span>
                             <span>⏱️ {resource.duration?.hours}h</span>
                             <span>📈 {resource.difficulty}</span>
@@ -289,7 +289,7 @@ const SkillEnhancement = () => {
                             href={resource.url}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded text-sm font-medium transition duration-300"
+                            className="bg-gradient-to-r from-richPurple to-deepPink hover:from-richPurple/90 hover:to-deepPink/90 text-white px-4 py-2 rounded text-sm font-medium transition duration-300"
                           >
                             Start Learning →
                           </a>
@@ -299,9 +299,9 @@ const SkillEnhancement = () => {
                   </div>
                 ) : (
                   <div className="text-center py-8">
-                    <div className="text-slate-500 text-4xl mb-4">📚</div>
+                    <div className="text-lightPink text-4xl mb-4">📚</div>
                     <h4 className="text-lg font-medium text-white mb-2">No resources found</h4>
-                    <p className="text-slate-400">Resources for this skill will be added soon.</p>
+                    <p className="text-lightPink">Resources for this skill will be added soon.</p>
                   </div>
                 )}
               </div>
@@ -326,34 +326,34 @@ const SkillCard = ({ skill, userLevel, onAddSkill, onViewResources }) => {
 
   const getDifficultyColor = (difficulty) => {
     switch (difficulty) {
-      case 'Beginner': return 'bg-green-100 text-green-800';
-      case 'Intermediate': return 'bg-yellow-100 text-yellow-800';
-      case 'Advanced': return 'bg-red-100 text-red-800';
-      default: return 'bg-slate-800/50 text-slate-200';
+      case 'Beginner': return 'bg-lightPink/20 text-lightPink';
+      case 'Intermediate': return 'bg-lightPink/20 text-lightPink';
+      case 'Advanced': return 'bg-lightPink/20 text-lightPink';
+      default: return 'bg-dark text-lightPink';
     }
   };
 
   const getDemandColor = (demand) => {
     switch (demand) {
-      case 'High': return 'bg-green-100 text-green-800';
-      case 'Medium': return 'bg-yellow-100 text-yellow-800';
-      case 'Low': return 'bg-red-100 text-red-800';
-      default: return 'bg-slate-800/50 text-slate-200';
+      case 'High': return 'bg-lightPink/20 text-lightPink';
+      case 'Medium': return 'bg-lightPink/20 text-lightPink';
+      case 'Low': return 'bg-lightPink/20 text-lightPink';
+      default: return 'bg-dark text-lightPink';
     }
   };
 
   return (
-    <div className="bg-slate-900/50 backdrop-blur-sm border border-slate-700/50 rounded-lg p-6 hover:shadow-xl transition-all duration-300">
+    <div className="bg-dark backdrop-blur-sm border border-deepPurple/50 rounded-lg p-6 hover:shadow-xl transition-all duration-300">
       <div className="flex justify-between items-start mb-3">
         <h3 className="text-lg font-semibold text-white">{skill.name || 'Unknown Skill'}</h3>
         {userLevel !== 'None' && (
-          <span className="bg-blue-100 text-blue-800 text-xs font-medium px-2 py-1 rounded">
+          <span className="bg-lightPink/20 text-lightPink text-xs font-medium px-2 py-1 rounded">
             {userLevel}
           </span>
         )}
       </div>
 
-      <p className="text-slate-400 text-sm mb-4">{skill.description || 'No description available'}</p>
+      <p className="text-lightPink text-sm mb-4">{skill.description || 'No description available'}</p>
 
       <div className="flex flex-wrap gap-2 mb-4">
         <span className={`text-xs font-medium px-2 py-1 rounded ${getDifficultyColor(skill.difficulty)}`}>
@@ -362,12 +362,12 @@ const SkillCard = ({ skill, userLevel, onAddSkill, onViewResources }) => {
         <span className={`text-xs font-medium px-2 py-1 rounded ${getDemandColor(skill.marketDemand)}`}>
           {skill.marketDemand || 'Unknown'} Demand
         </span>
-        <span className="bg-purple-100 text-purple-800 text-xs font-medium px-2 py-1 rounded">
+        <span className="bg-lightPink/20 text-lightPink text-xs font-medium px-2 py-1 rounded">
           {skill.category || 'General'}
         </span>
       </div>
 
-      <div className="text-sm text-slate-400 mb-4">
+      <div className="text-sm text-lightPink mb-4">
         ⏱️ ~{skill.learningTimeEstimate || 'N/A'} hours to learn
       </div>
 
@@ -375,7 +375,7 @@ const SkillCard = ({ skill, userLevel, onAddSkill, onViewResources }) => {
       <div className="mb-3">
         <button
           onClick={() => onViewResources(skill)}
-          className="w-full bg-purple-600 hover:bg-purple-700 text-white font-medium py-2 px-4 rounded-lg transition duration-300 mb-2"
+          className="w-full bg-gradient-to-r from-richPurple to-deepPink hover:from-richPurple/90 hover:to-deepPink/90 text-white font-medium py-2 px-4 rounded-lg transition duration-300 mb-2"
         >
           📚 View Learning Resources
         </button>
@@ -386,20 +386,20 @@ const SkillCard = ({ skill, userLevel, onAddSkill, onViewResources }) => {
         !showAddForm ? (
           <button
             onClick={() => setShowAddForm(true)}
-            className="w-full bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-4 rounded-lg transition duration-300"
+            className="w-full bg-gradient-to-r from-richPurple to-deepPink hover:from-richPurple/90 hover:to-deepPink/90 text-white font-medium py-2 px-4 rounded-lg transition duration-300"
           >
             Add to Profile
           </button>
         ) : (
           <div className="space-y-3">
             <div>
-              <label className="block text-xs font-medium text-slate-300 mb-1">
+              <label className="block text-xs font-medium text-lightPink mb-1">
                 Current Level
               </label>
               <select
                 value={currentLevel}
                 onChange={(e) => setCurrentLevel(e.target.value)}
-                className="w-full text-sm border border-gray-300 rounded px-2 py-1 focus:outline-none focus:ring-1 focus:ring-blue-500"
+                className="w-full text-sm border border-deepPurple/50 rounded px-2 py-1 focus:outline-none focus:ring-1 focus:ring-lightPink"
               >
                 <option value="None">None</option>
                 <option value="Basic">Basic</option>
@@ -409,13 +409,13 @@ const SkillCard = ({ skill, userLevel, onAddSkill, onViewResources }) => {
             </div>
             
             <div>
-              <label className="block text-xs font-medium text-slate-300 mb-1">
+              <label className="block text-xs font-medium text-lightPink mb-1">
                 Target Level
               </label>
               <select
                 value={targetLevel}
                 onChange={(e) => setTargetLevel(e.target.value)}
-                className="w-full text-sm border border-gray-300 rounded px-2 py-1 focus:outline-none focus:ring-1 focus:ring-blue-500"
+                className="w-full text-sm border border-deepPurple/50 rounded px-2 py-1 focus:outline-none focus:ring-1 focus:ring-lightPink"
               >
                 <option value="Basic">Basic</option>
                 <option value="Intermediate">Intermediate</option>
@@ -427,13 +427,13 @@ const SkillCard = ({ skill, userLevel, onAddSkill, onViewResources }) => {
             <div className="flex gap-2">
               <button
                 onClick={handleAddSkill}
-                className="flex-1 bg-green-600 hover:bg-green-700 text-white text-sm font-medium py-1 px-3 rounded transition duration-300"
+                className="flex-1 bg-gradient-to-r from-richPurple to-deepPink hover:from-richPurple/90 hover:to-deepPink/90 text-white text-sm font-medium py-1 px-3 rounded transition duration-300"
               >
                 Add
               </button>
               <button
                 onClick={() => setShowAddForm(false)}
-                className="flex-1 bg-slate-700 hover:bg-slate-600 text-slate-300 text-sm font-medium py-1 px-3 rounded transition duration-300"
+                className="flex-1 bg-gradient-to-r from-deepPurple to-richPurple hover:from-deepPurple/90 hover:to-richPurple/90 text-lightPink text-sm font-medium py-1 px-3 rounded transition duration-300"
               >
                 Cancel
               </button>
@@ -441,7 +441,7 @@ const SkillCard = ({ skill, userLevel, onAddSkill, onViewResources }) => {
           </div>
         )
       ) : (
-        <button className="w-full bg-green-100 text-green-800 font-medium py-2 px-4 rounded-lg cursor-default">
+        <button className="w-full bg-lightPink/20 text-lightPink font-medium py-2 px-4 rounded-lg cursor-default">
           ✓ In Your Profile
         </button>
       )}
